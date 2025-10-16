@@ -1,0 +1,94 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    background: url(FIRST.png);
+    background-repeat: no-repeat;
+    background-size: 100vw;
+}
+
+header{
+    background-color: whitesmoke;
+ 
+}
+a{
+    text-decoration: none;
+    color:rgb(43, 40, 40);
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    margin-right: 4%;
+    position: relative;
+    left: 15vw;
+    bottom: 1.5vw;
+    font-weight: bold;
+     position: relative;
+     border: 1px solid cyan;
+  left: 50vw;
+  color: black;
+  background-color: transparent;
+  padding: 13px;
+}
+a:hover{
+ box-shadow: inset 2px 2px 10px pink,
+   inset -2px -2px 10px pink;
+  border: 1px solid whitesmoke; 
+}
+a:nth-child(5){
+border: 1px solid rgb(13, 189, 189);
+}
+h3{
+     position: relative; 
+     font-family:serif;
+     top: 1vw;
+    font-size: 3.5vw;
+     position: relative;
+  left: 8vw;
+}
+h1{
+    font-size: 7vw;
+    position: relative;
+    left: 21vw;
+    top: 12vw;
+    font-family: serif;
+    color: white;
+}
+p{
+    color: white;
+    font-size: 3vw;
+    position: relative;
+    top: 14vw;
+    left: 8.5vw;
+}
+button:nth-child(1){
+  padding: 2vw 3vw 2vw 2vw;
+  font-size: 2vw;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  position: relative;
+  top: 17vw;
+  left: 23vw;
+  cursor: pointer;
+}
+button:nth-child(1):hover{
+    background-color: transparent;
+    color: white;
+    border:1px solid white;
+}
+button:nth-child(2){
+     padding: 2vw 3vw 2vw 2vw;
+  font-size: 2vw;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  position: relative;
+  top: 17vw;
+  background-color: transparent;
+  outline: none;
+  left: 28vw;
+  border: 1px solid white;
+}
+button:nth-child(2):hover{
+    background-color: transparent;
+    border:1px solid black;
+    color: cyan;
+    backdrop-filter: blur(40px);
+}
+
